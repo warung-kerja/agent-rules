@@ -1,6 +1,6 @@
 # Session model presets and automatic upgrades
 
-Updated: 2026-10-26. Applies to all four project presets.
+Updated: 2026-10-26. Applies to every project preset.
 
 ## Family defaults
 

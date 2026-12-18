@@ -13,7 +13,7 @@ Store runtime bindings where appropriate for the project's visibility. For publi
 
 ## Other presets
 
-For Design, Website, or General, replace the product-role table above with only the rows specified by the [selected guide](../workflows/project-session-setup.md). Record each role's preferred family, actual model/route, chat ID/host, and verified status. The routine table below is product-only; non-product presets are on demand unless separately configured.
+For any other preset, replace the product-role table above with only the rows specified by the [selected guide](../workflows/project-session-setup.md). Record each role's preferred family, actual model/route, chat ID/host, and verified status. The routine table below is product-only; non-product presets are on demand unless separately configured.
 
 ## Model upgrade record
 

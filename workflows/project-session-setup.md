@@ -1,6 +1,6 @@
 # Choose and set up a project session preset
 
-Updated: 2026-10-29.
+Updated: 2026-12-18.
 
 All sessions follow the [shared principles](../standards/session-principles.md), [core rules](../standards/core-rules.md), and [model upgrade policy](../standards/model-presets.md).
 
@@ -13,6 +13,7 @@ Use the owner's stated project type. If it is unclear, ask which setup fits befo
 | Project type | Session guide | Team size |
 | --- | --- | --- |
 | Product development | [Product](product-session-setup.md) | 6 |
+| Media production (shorts, episodes, or other audiovisual releases) | [Production](production-session-setup.md) | 6 |
 | Branding or design | [Design](design-session-setup.md) | 5 |
 | Prototype or website | [Prototype / website](website-session-setup.md) | 4 |
 | Generic / all purpose | [General](general-session-setup.md) | 2 |
@@ -27,9 +28,11 @@ A website does not automatically require the six-role product team. Use the Prot
 4. When authorized to establish the team, create missing role chats using the common preamble below with the matching canonical role file path. Resolve family models using the model policy, verify their actual bindings, and preserve project-specific pins. Record missing tools/models as blockers.
 5. Verify that each role accepted its remit and read the adopted rules. Check harmless routing acknowledgement only within authorized routes. Record the final session bindings and any deferred configuration. Do not run image generation, renders, builds, or deployments merely to prove a chat exists.
 
-The three non-product presets are on demand by default. No Manager polling, Sweeper, Reviewer, or other recurring routine is implied. Substantial or risky work still needs independent review under the shared principles; use an authorized fresh review context without adding permanent roles by default.
+Non-product presets are on demand by default. No Manager polling, Sweeper, Reviewer, or other recurring routine is implied. Substantial or risky work still needs independent review under the shared principles; use an authorized fresh review context without adding permanent roles by default.
 
-## Common preamble for Design, Website, and General roles
+<a id="common-preamble-for-design-website-and-general-roles"></a>
+
+## Common startup preamble
 
 Replace placeholders. Resolve `<ROLE_FILE>` to the canonical `roles/*.md` file linked by the selected guide, using the adopted checkout or snapshot. Read the role file directly; do not maintain another role-description copy here:
 

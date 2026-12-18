@@ -1,6 +1,6 @@
 # Principles for every session
 
-Updated: 2026-10-25. Applies to every role and session, including work outside product development. The six-session team remains conditional on the project being product development.
+Updated: 2026-10-25. Applies to every role and session, including work outside product development. Use the roster for the selected project preset.
 
 These are the shared baseline. Apply them within the owner's agreed scope, applicable runtime instructions, and project-specific constraints. Role definitions explain responsibilities; these principles govern how each role works.
 
