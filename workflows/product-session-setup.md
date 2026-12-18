@@ -13,7 +13,7 @@ First ask the owner: **“Is this a product-development project?”** An explici
 For this workflow, product development means building or maintaining a software product, application, or product website with ongoing implementation work. A research task, branding project, documentation library, or one-off administrative job does not automatically qualify.
 
 - **Yes:** establish the six roles below.
-- **No:** skip this structure and select the [Design, Website, or General preset](project-session-setup.md).
+- **No:** skip this structure and select the [appropriate project preset](project-session-setup.md).
 - **Unclear:** clarify before creating sessions or routines.
 
 Writing or reading this guide does not itself authorize creating chats, messaging them, or enabling schedules. Apply it when the owner asks to set up the team. Confirm missing project settings; reuse authorization already given.

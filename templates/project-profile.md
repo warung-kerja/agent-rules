@@ -5,8 +5,8 @@ Fill this in inside the consuming project repository or documented project folde
 ## Identity and adoption
 
 - Project name: TBD
-- Project preset: product-development / design / website / general / needs clarification
-- Product development: yes / no (only the product preset uses the six-session team)
+- Project preset: product-development / production / design / website / general / needs clarification
+- Product development: yes / no
 - Software work in scope: yes / no (product-development and website default to yes; assess scripts/tools in other presets)
 - Simple-implementation standard: applicable at adopted revision / not applicable to non-code work / unavailable at selected older revision; record exceptions below
 - Optional Ponytail plugin: not required or installed by rules adoption; record separately verified installation only if requested

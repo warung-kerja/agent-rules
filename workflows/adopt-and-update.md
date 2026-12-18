@@ -48,7 +48,7 @@ Editing a role file updates the library only. No running chat reload, cross-proj
 
 ### Existing preset and principles migrations
 
-To adopt the four-preset setup and model upgrades, include `standards/model-presets.md`, the selector, and the selected setup guide in the recorded paths/snapshots. Refresh existing prompts and runtime entrypoints. Record family, actual model, explicit pins, and upgrade status per session. Existing projects may reconcile verified same-family successors under this policy without a full rules migration; record the model-policy source separately. Other standards still follow pinned adoption. No existing chat, routine, or watcher changes merely because these files are added.
+To adopt a project preset and model upgrades, include `standards/model-presets.md`, the selector, and the selected setup guide in the recorded paths/snapshots. Refresh existing prompts and runtime entrypoints. Record family, actual model, explicit pins, and upgrade status per session. Existing projects may reconcile verified same-family successors under this policy without a full rules migration; record the model-policy source separately. Other standards still follow pinned adoption. No existing chat, routine, or watcher changes merely because these files are added.
 
 When adopting the session principles, add `standards/session-principles.md` to the selected paths and any vendored snapshot. Update the runtime entrypoint and every role's common preamble to read it, including existing sessions. Preserve the 15 principles as one canonical list rather than making separate role-specific copies. Check local model/effort and delegation policies for conflicts; record any constraints or agreed exceptions. No schedule changes are required by this addition.
 

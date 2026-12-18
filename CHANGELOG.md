@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-18 — Production preset
+
+- Added an on-demand team for audiovisual production with Production, Editor, Music, General, Designer, and Builder. The guide covers handoffs from an accepted brief through source assets, cues, design, and a reviewed cut.
+- New projects can select Production during setup. Existing projects can switch through a deliberate refresh: map existing chats to the six roles, preserve active assignments, and record actual model bindings. Spending, routing, schedules, and publication follow each project's own authority.
+
 ## 2026-11-27 — Optional PStack playbooks
 
 - Added guidance on when to use PStack, which session owns the task, explicit Codex and Cursor invocation, and what to do when the tool is unavailable.
